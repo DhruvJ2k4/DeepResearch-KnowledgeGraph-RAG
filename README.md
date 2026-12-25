@@ -1,5 +1,13 @@
-# DeepResearch-KnowledgeGraph-RAG
+# From a command line to a document search app
 
-This was the first version, from June 2025: PDFs in, a graph of the ideas in them, answers out, all from the command line.
+This early prototype took PDFs, built a graph of the ideas in them and used it to answer questions. It became [KnowledgeGraph-RAG](https://github.com/DhruvJ2k4/KnowledgeGraph-RAG), which adds a web interface and accounts.
 
-It grew into [KnowledgeGraph-RAG](https://github.com/DhruvJ2k4/KnowledgeGraph-RAG), which has a web app, accounts and proper setup steps. Start there.
+**[Trace a retrieval example in your browser](https://dhruvj2k4.github.io/work/ai-systems/)**
+
+## Follow the original pipeline
+
+1. [Read and split the source PDFs](modules/data_loader.py).
+2. [Extract entities](modules/JSON_NER.py) and [build the graph](modules/KnowledgeGraph.py).
+3. [Combine the search paths](modules/agent.py).
+
+This snapshot references a local `config.py`. For a development setup, use the [successor project](https://github.com/DhruvJ2k4/KnowledgeGraph-RAG#run-it) with a dedicated empty graph database.
